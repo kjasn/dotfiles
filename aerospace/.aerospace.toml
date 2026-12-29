@@ -258,6 +258,10 @@ run = "layout floating"
 if.app-id = "com.sublimetext.4"
 run = "layout floating"
 
+[[on-window-detected]]
+if.app-id = "com.yetone.magpie"
+run = "layout floating"
+
 # put these to workspace S everytime open it
 [[on-window-detected]]
 if.app-id = "com.mitchellh.ghostty"
@@ -296,10 +300,10 @@ preset = "qwerty"
 [gaps]
 inner.horizontal = 20
 inner.vertical = 10
-outer.left = 10
-outer.bottom = 5
-outer.top = 5
-outer.right = 10
+outer.left = 50
+outer.bottom = 30
+outer.top = 30
+outer.right = 50
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
